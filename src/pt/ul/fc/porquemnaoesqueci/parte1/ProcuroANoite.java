@@ -32,13 +32,6 @@ public class ProcuroANoite {
 
     public static void esperoANoite() {
         System.out.println("Espero à noite,");
-        // esta espera ativa serve para simular uma carga muito grande. Deve ser
-        // retirada antes de publicar o codigo. Sem isso, o programa fica super
-        // lento...
-        long fim = System.nanoTime() + 5 * 1000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void porQuemNaoEsqueci() {
@@ -66,3 +59,5 @@ public class ProcuroANoite {
         System.out.println("Por sinais perdidos,");
     }
 }
+
+

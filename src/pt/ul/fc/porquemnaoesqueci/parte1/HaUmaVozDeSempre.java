@@ -24,7 +24,7 @@ public class HaUmaVozDeSempre {
         EsperoEmVao.esperoEmVao(0);
         // Atenção: este valor de espera serve apenas para testar. Tem de ficar a 0 antes de
         // publicar!
-        EsperoEmVao.porTemposAntigos(1000 * 10);
+        EsperoEmVao.porTemposAntigos(0);
         EsperoEmVao.porUmaCancao();
         EsperoEmVao.aindaProcuro();
         EsperoEmVao.porQuemNaoEsqueci();
